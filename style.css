@@ -101,3 +101,8 @@ header {
   text-align: center;
   margin-top: 0.25rem;
 }
+#out.hovering {
+  background-color: #fcd34d; 
+  border: 2px solid #d97706;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
